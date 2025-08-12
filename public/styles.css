@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background:#f5f5f5; color:#222; margin:0; padding:0; }
+header { background:#fff; padding:10px 20px; display:flex; align-items:center; justify-content:space-between; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+#app { max-width:800px; margin:20px auto; }
+textarea { width:100%; min-height:60px; }
+.post { background:#fff; padding:10px; margin-bottom:10px; border-radius:6px; box-shadow:0 1px 2px rgba(0,0,0,0.04); }
+.meta { font-size:0.9em; color:#555; margin-bottom:8px; }
+.actions button { margin-right:6px; }
